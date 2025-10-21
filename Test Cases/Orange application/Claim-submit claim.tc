@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Claim-submit claim</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f0dfe8fb-9aaa-4614-973a-b8d3beca9da5</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>RUT02-Adding to cart</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0a6c6020-d376-4298-939c-fd86a6f0d5f8</testCaseGuid>
+</TestCaseEntity>
